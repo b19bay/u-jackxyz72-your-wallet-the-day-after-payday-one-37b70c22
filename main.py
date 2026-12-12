@@ -1,6 +1,6 @@
 import os
 
-LINE = "'Coffee at home pays for itself,' I whispered yesterday, fat on payday. $612 espresso machine, 2 café runs since; next payday my cut comes first: $60 behind your license till Monday."
+LINE = "'Coffee at home pays for itself,' I whispered yesterday, fat on payday. $612 espresso machine, 2 café runs since; next payday, no whisper: justify the next one out loud at the till, alone."
 
 
 def main():
